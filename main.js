@@ -1,0 +1,2 @@
+import './style.css';
+let t=1500, int; document.getElementById('start').onclick=(e)=>{ clearInterval(int); e.target.innerText='Running...'; int=setInterval(()=>{t--; document.getElementById('timer').innerText=Math.floor(t/60)+':'+(t%60).toString().padStart(2,'0'); if(t<=0)clearInterval(int);},1000); }
